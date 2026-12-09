@@ -40,7 +40,7 @@ print(edge)
 
 """
 pos = nx.spring_layout(G)
-nx.draw(G, pos, with_labels=True)
+nx.draw(G, pos, with_labels=True)    
 labels = nx.get_edge_attributes(G, "weight")
 nx.draw_networkx_edge_labels(G, pos, edge_labels=labels)
 plt.savefig("plot")
